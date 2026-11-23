@@ -1,0 +1,62 @@
+league,raw_name,first_seen_in,normalized_name,api_query,canonical_override,sportsdb_id,sportsdb_name,best_candidate,match_score,method,team_name,team_id
+EGY,Al Ahly,wikipedia,ahly,Al Ahly,,138995.0,Al Ahly,Al Ahly,1.0,exact,Al Ahly,EGY-al-ahly
+EGY,Al Ittihad,wikipedia,ittihad,Al Ittihad Alexandria,,139839.0,Al Ittihad Alexandria,Al Ittihad Alexandria,0.85,fuzzy_reviewed,Al Ittihad Alexandria,EGY-al-ittihad-alexandria
+EGY,Al Masry,wikipedia,masry,Al Masry,,139844.0,Al Masry,Al Masry,1.0,exact,Al Masry,EGY-al-masry
+EGY,Al Mokawloon Al Arab,wikipedia,mokawloon arab,Al Mokawloon Al Arab,,139837.0,Al-Mokawloon al-Arab,Al-Mokawloon al-Arab,1.0,exact,Al-Mokawloon al-Arab,EGY-al-mokawloon-al-arab
+EGY,Aswan,wikipedia,aswan,Aswan,,139847.0,Aswan SC,Aswan SC,1.0,exact,Aswan SC,EGY-aswan-sc
+EGY,Baladiyat El Mahalla,wikipedia,baladiyat mahalla,Baladiyat El Mahalla,,,,Ghazl El Mahalla,0.6667,unmatched,Baladiyat El Mahalla,EGY-baladiyat-el-mahalla
+EGY,Ceramica Cleopatra,wikipedia,ceramica cleopatra,Ceramica Cleopatra,,140795.0,Ceramica Cleopatra,Ceramica Cleopatra,1.0,exact,Ceramica Cleopatra,EGY-ceramica-cleopatra
+EGY,ENPPI,wikipedia,enppi,ENPPI,,139841.0,ENPPI,ENPPI,1.0,exact,ENPPI,EGY-enppi
+EGY,Eastern Company,wikipedia,eastern company,Eastern Company,,,,Asyut Petroleum,0.4667,unmatched,Eastern Company,EGY-eastern-company
+EGY,El Dakhleya,wikipedia,dakhleya,El Dakhleya,,147117.0,El Dakhleya,El Dakhleya,1.0,exact,El Dakhleya,EGY-el-dakhleya
+EGY,El Gouna,wikipedia,gouna,El Gouna,,139845.0,El Gouna,El Gouna,1.0,exact,El Gouna,EGY-el-gouna
+EGY,Future,wikipedia,future,Future,Modern Sport,144160.0,Modern Sport,Modern Sport,1.0,rename_override+exact,Modern Sport,EGY-modern-sport
+EGY,Ghazl El Mahalla,wikipedia,ghazl mahalla,Ghazl El Mahalla,,140794.0,Ghazl El Mahalla,Ghazl El Mahalla,1.0,exact,Ghazl El Mahalla,EGY-ghazl-el-mahalla
+EGY,Haras El Hodoud,wikipedia,haras hodoud,Haras El Hodoud,,139846.0,Haras El Hodoud,Haras El Hodoud,1.0,exact,Haras El Hodoud,EGY-haras-el-hodoud
+EGY,Ismaily,wikipedia,ismaily,Ismaily,,139843.0,Ismaily,Ismaily,1.0,exact,Ismaily,EGY-ismaily
+EGY,Misr Lel Makkasa,wikipedia,misr lel makkasa,Misr Lel Makkasa,,139851.0,Misr Lel Makkasa,Misr Lel Makkasa,1.0,exact,Misr Lel Makkasa,EGY-misr-lel-makkasa
+EGY,Modern Future,wikipedia,modern future,Modern Future,Modern Sport,144160.0,Modern Sport,Modern Sport,1.0,rename_override+exact,Modern Sport,EGY-modern-sport
+EGY,Modern Sport,wikipedia,modern sport,Modern Sport,,144160.0,Modern Sport,Modern Sport,1.0,exact,Modern Sport,EGY-modern-sport
+EGY,National Bank,wikipedia,national bank,National Bank of Egypt,,140796.0,National Bank of Egypt,National Bank of Egypt,1.0,exact,National Bank of Egypt,EGY-national-bank-of-egypt
+EGY,National Bank of Egypt,wikipedia,national bank,National Bank of Egypt,,140796.0,National Bank of Egypt,National Bank of Egypt,1.0,exact,National Bank of Egypt,EGY-national-bank-of-egypt
+EGY,Petrojet,wikipedia,petrojet,Petrojet,,149410.0,Petrojet,Petrojet,1.0,exact,Petrojet,EGY-petrojet
+EGY,Pharco,wikipedia,pharco,Pharco,,144159.0,Pharco,Pharco,1.0,exact,Pharco,EGY-pharco
+EGY,Pyramids,wikipedia,pyramids,Pyramids,,139838.0,Pyramids,Pyramids,1.0,exact,Pyramids,EGY-pyramids
+EGY,Smouha,wikipedia,smouha,Smouha,,139840.0,Smouha,Smouha,1.0,exact,Smouha,EGY-smouha
+EGY,Tala'ea El Gaish,wikipedia,talaea gaish,Tala'ea El Gaish,,,,Ghazl El Mahalla,0.48,unmatched,Tala'ea El Gaish,EGY-talaea-el-gaish
+EGY,ZED,wikipedia,zed,ZED,,139852.0,ZED,ZED,1.0,exact,ZED,EGY-zed
+EGY,Zamalek,wikipedia,zamalek,Zamalek,,138997.0,Zamalek,Zamalek,1.0,exact,Zamalek,EGY-zamalek
+ENG,Arsenal,football-data.co.uk,arsenal,Arsenal,,133604.0,Arsenal,Arsenal,1.0,exact,Arsenal,ENG-arsenal
+ENG,Aston Villa,football-data.co.uk,aston villa,Aston Villa,,133601.0,Aston Villa,Aston Villa,1.0,exact,Aston Villa,ENG-aston-villa
+ENG,Bournemouth,football-data.co.uk,bournemouth,Bournemouth,,134301.0,Bournemouth,Bournemouth,1.0,exact,Bournemouth,ENG-bournemouth
+ENG,Brentford,football-data.co.uk,brentford,Brentford,,134355.0,Brentford,Brentford,1.0,exact,Brentford,ENG-brentford
+ENG,Brighton,football-data.co.uk,brighton,Brighton and Hove Albion,,133619.0,Brighton and Hove Albion,Brighton and Hove Albion,1.0,exact,Brighton and Hove Albion,ENG-brighton-and-hove-albion
+ENG,Burnley,football-data.co.uk,burnley,Burnley,,133623.0,Burnley,Burnley,1.0,exact,Burnley,ENG-burnley
+ENG,Cardiff,football-data.co.uk,cardiff,Cardiff City,,133637.0,Cardiff City,Cardiff City,0.85,fuzzy_reviewed,Cardiff City,ENG-cardiff-city
+ENG,Chelsea,football-data.co.uk,chelsea,Chelsea,,133610.0,Chelsea,Chelsea,1.0,exact,Chelsea,ENG-chelsea
+ENG,Crystal Palace,football-data.co.uk,crystal palace,Crystal Palace,,133632.0,Crystal Palace,Crystal Palace,1.0,exact,Crystal Palace,ENG-crystal-palace
+ENG,Everton,football-data.co.uk,everton,Everton,,133615.0,Everton,Everton,1.0,exact,Everton,ENG-everton
+ENG,Fulham,football-data.co.uk,fulham,Fulham,,133600.0,Fulham,Fulham,1.0,exact,Fulham,ENG-fulham
+ENG,Huddersfield,football-data.co.uk,huddersfield,Huddersfield Town,,133932.0,Huddersfield Town,Huddersfield Town,0.85,fuzzy_reviewed,Huddersfield Town,ENG-huddersfield-town
+ENG,Hull,football-data.co.uk,hull,Hull City,,133617.0,Hull City,Hull City,0.85,fuzzy_reviewed,Hull City,ENG-hull-city
+ENG,Ipswich,football-data.co.uk,ipswich,Ipswich Town,,133622.0,Ipswich Town,Ipswich Town,0.85,fuzzy_reviewed,Ipswich Town,ENG-ipswich-town
+ENG,Leeds,football-data.co.uk,leeds,Leeds United,,133635.0,Leeds United,Leeds United,0.85,fuzzy_reviewed,Leeds United,ENG-leeds-united
+ENG,Leicester,football-data.co.uk,leicester,Leicester City,,133626.0,Leicester City,Leicester City,0.85,fuzzy_reviewed,Leicester City,ENG-leicester-city
+ENG,Liverpool,football-data.co.uk,liverpool,Liverpool,,133602.0,Liverpool,Liverpool,1.0,exact,Liverpool,ENG-liverpool
+ENG,Luton,football-data.co.uk,luton,Luton Town,,133888.0,Luton Town,Luton Town,0.85,fuzzy_reviewed,Luton Town,ENG-luton-town
+ENG,Man City,football-data.co.uk,manchester city,Manchester City,,133613.0,Manchester City,Manchester City,1.0,exact,Manchester City,ENG-manchester-city
+ENG,Man United,football-data.co.uk,manchester united,Manchester United,,133612.0,Manchester United,Manchester United,1.0,exact,Manchester United,ENG-manchester-united
+ENG,Middlesbrough,football-data.co.uk,middlesbrough,Middlesbrough,,133628.0,Middlesbrough,Middlesbrough,1.0,exact,Middlesbrough,ENG-middlesbrough
+ENG,Newcastle,football-data.co.uk,newcastle,Newcastle United,,134777.0,Newcastle United,Newcastle United,0.85,fuzzy_reviewed,Newcastle United,ENG-newcastle-united
+ENG,Norwich,football-data.co.uk,norwich,Norwich City,,133608.0,Norwich City,Norwich City,0.85,fuzzy_reviewed,Norwich City,ENG-norwich-city
+ENG,Nott'm Forest,football-data.co.uk,nottingham forest,Nottingham Forest,,,,Tottenham Hotspur,0.6154,unmatched,Nottingham Forest,ENG-nottingham-forest
+ENG,Sheffield United,football-data.co.uk,sheffield united,Sheffield United,,133811.0,Sheffield United,Sheffield United,1.0,exact,Sheffield United,ENG-sheffield-united
+ENG,Southampton,football-data.co.uk,southampton,Southampton,,134778.0,Southampton,Southampton,1.0,exact,Southampton,ENG-southampton
+ENG,Stoke,football-data.co.uk,stoke,Stoke City,,133609.0,Stoke City,Stoke City,0.85,fuzzy_reviewed,Stoke City,ENG-stoke-city
+ENG,Sunderland,football-data.co.uk,sunderland,Sunderland,,133603.0,Sunderland,Sunderland,1.0,exact,Sunderland,ENG-sunderland
+ENG,Swansea,football-data.co.uk,swansea,Swansea City,,133614.0,Swansea City,Swansea City,1.0,exact,Swansea City,ENG-swansea-city
+ENG,Tottenham,football-data.co.uk,tottenham,Tottenham Hotspur,,133616.0,Tottenham Hotspur,Tottenham Hotspur,1.0,exact,Tottenham Hotspur,ENG-tottenham-hotspur
+ENG,Watford,football-data.co.uk,watford,Watford,,133624.0,Watford,Watford,1.0,exact,Watford,ENG-watford
+ENG,West Brom,football-data.co.uk,west bromwich,West Bromwich Albion,,133611.0,West Bromwich Albion,West Bromwich Albion,1.0,exact,West Bromwich Albion,ENG-west-bromwich-albion
+ENG,West Ham,football-data.co.uk,west ham,West Ham United,,133636.0,West Ham United,West Ham United,0.92,fuzzy_auto,West Ham United,ENG-west-ham-united
+ENG,Wolves,football-data.co.uk,wolves,Wolverhampton Wanderers,,133599.0,Wolverhampton Wanderers,Wolverhampton Wanderers,1.0,manual_match,Wolverhampton Wanderers,ENG-wolverhampton-wanderers

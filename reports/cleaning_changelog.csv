@@ -1,0 +1,24 @@
+stage,step,column,rule,rows_affected,before_example,after_example
+1_ingestion,keep_shared_columns,*,keep the columns present in every season file,527,120 columns,38 shared columns
+2_dates,parse_dates,Date,explicit day-first format per season (config),3800,13/08/16,2016-08-13
+2_dates,reject_invalid_dates,Date,unparseable or outside season window -> rejected,0,,
+2_dates,kickoff_to_utc,Time,Europe/London local -> UTC (BST shift -1 h),2280,2019-08-09 20:00,2019-08-09T19:00:00Z
+3_transformation,grid_to_long,cell_raw,wide results grid -> one row per match,1143,row 'Al Ahly' / column 'CCL' = '4–0',Al Ahly 4-0 Ceramica Cleopatra
+3_transformation,reject_diagonal_cells,cell_raw,diagonal cell (team vs itself) is not a match,90,—,rejected
+3_transformation,reject_empty_cells,cell_raw,empty cell = fixture not played in this format,225,,rejected
+3_transformation,split_score,cell_raw,"regex (\d+)[–-](\d+)(\[x\])? -> home_goals, away_goals",1143,4–0,4 / 0
+3_transformation,strip_score_footnote,cell_raw,footnote marker moved to result_note,3,2–0[a],score + note 'a'
+4_cleaning,normalize_missing_tokens,strTeamAlternate,M3: empty/null-like token -> NA,1,'',
+4_cleaning,normalize_missing_tokens,strTeamShort,M3: empty/null-like token -> NA,33,'',
+4_cleaning,normalize_missing_tokens,strStadium,M3: empty/null-like token -> NA,1,'',
+4_cleaning,normalize_missing_tokens,strKeywords,M3: empty/null-like token -> NA,25,'',
+4_cleaning,normalize_missing_tokens,strWebsite,M3: empty/null-like token -> NA,9,'',
+4_cleaning,founded_year_zero,intFormedYear,M3: 0 means unknown -> NA,0,0,
+4_cleaning,founded_year_range,intFormedYear,"M4: outside [1850, 2026] -> NA",0,,
+4_cleaning,api_reject_duplicate_record_same_idTeam,idTeam,API record rejected: duplicate_record_same_idTeam,18,Al Ahly,rejected
+4_cleaning,api_reject_not_soccer,idTeam,API record rejected: not_soccer,1,Nottingham Forest,rejected
+4_cleaning,extract_arabic_name,strTeamAlternate,"split packed alternates, detect Arabic script, normalise alef/yaa/taa marbuta",23,"Abu Qir Fertilizers Sports Club, نادي أبو قير للأسمدة الرياضي, Abu Qir Semad",نادي ابو قير للاسمده الرياضي
+4_cleaning,team_name_mapped,home_team_raw/away_team_raw,raw name -> standard team_id via alias table + fuzzy match,3225,Leicester,Leicester City (ENG-leicester-city)
+4_cleaning,deduplicate_fixtures,league+season+stage+home+away,second copy of the same fixture -> rejected,0,,
+4_cleaning,check_result_letter,result_raw,FTR must agree with goals; computed value kept,0,,
+4_cleaning,trim_referee,referee,strip surrounding spaces,1,,

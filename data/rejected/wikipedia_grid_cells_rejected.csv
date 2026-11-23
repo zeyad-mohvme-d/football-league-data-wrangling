@@ -1,0 +1,316 @@
+season,stage,grid_no,grid_row,grid_col,home_team_raw,away_team_raw,away_abbr,away_link_title,cell_raw,cell_type,source_file,reject_reason
+2021-22,regular_season,1,1,1,Al Ahly,Al Ahly,AHL,Al Ahly SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,2,2,Ceramica Cleopatra,Ceramica Cleopatra,CCL,Ceramica Cleopatra FC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,3,3,Eastern Company,Eastern Company,EAS,Eastern Company SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,4,4,ENPPI,ENPPI,ENP,ENPPI SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,5,5,Future,Future,FUT,Future FC (Egypt),—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,6,6,Ghazl El Mahalla,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,7,7,El Gouna,El Gouna,GOU,El Gouna FC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,8,8,Ismaily,Ismaily,ISM,Ismaily SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,9,9,Al Ittihad,Al Ittihad,ITH,Al Ittihad Alexandria Club,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,10,10,Al Masry,Al Masry,MAS,Al Masry SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,11,11,Misr Lel Makkasa,Misr Lel Makkasa,MMK,Misr Lel Makkasa SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,12,12,Al Mokawloon Al Arab,Al Mokawloon Al Arab,MOK,Al Mokawloon Al Arab SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,13,13,National Bank of Egypt,National Bank of Egypt,NBE,National Bank of Egypt SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,14,14,Pharco,Pharco,PHA,Pharco FC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,15,15,Pyramids,Pyramids,PYR,Pyramids FC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,16,16,Smouha,Smouha,SMO,Smouha SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,17,17,Tala'ea El Gaish,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2021-22,regular_season,1,18,18,Zamalek,Zamalek,ZAM,Zamalek SC,—,diagonal,egyptian_premier_league_202122_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,1,1,Al Ahly,Al Ahly,AHL,Al Ahly SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,2,2,Aswan,Aswan,ASW,Aswan SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,3,3,Ceramica Cleopatra,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,4,4,El Dakhleya,El Dakhleya,DAK,El Dakhleya SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,5,5,ENPPI,ENPPI,ENP,ENPPI SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,6,6,Future,Future,FUT,Future FC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,7,7,Ghazl El Mahalla,Ghazl El Mahalla,GHA,Ghazl El Mahalla SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,8,8,Haras El Hodoud,Haras El Hodoud,HAR,Haras El Hodoud SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,9,9,Ismaily,Ismaily,ISM,Ismaily SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,10,10,Al Ittihad,Al Ittihad,ITT,Al Ittihad Alexandria Club,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,11,11,Al Masry,Al Masry,MAS,Al Masry SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,12,12,Al Mokawloon Al Arab,Al Mokawloon Al Arab,MOK,Al Mokawloon Al Arab SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,13,13,National Bank,National Bank,NAT,National Bank of Egypt SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,14,14,Pharco,Pharco,PHA,Pharco FC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,15,15,Pyramids,Pyramids,PYR,Pyramids FC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,16,16,Smouha,Smouha,SMO,Smouha SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,17,17,Tala'ea El Gaish,Tala'ea El Gaish,TAL,Tala'ea El Gaish SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2022-23,regular_season,1,18,18,Zamalek,Zamalek,ZAM,Zamalek SC,—,diagonal,egyptian_premier_league_202223_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,1,1,Al Ahly,Al Ahly,AHL,Al Ahly SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,2,2,Baladiyat El Mahalla,Baladiyat El Mahalla,BMH,Baladiyat El Mahalla SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,3,3,Ceramica Cleopatra,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,4,4,El Dakhleya,El Dakhleya,DKH,El Dakhleya SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,5,5,ENPPI,ENPPI,ENP,ENPPI SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,6,6,El Gouna,El Gouna,GOU,El Gouna FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,7,7,Ismaily,Ismaily,ISM,Ismaily SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,8,8,Al Ittihad,Al Ittihad,ITH,Al Ittihad Alexandria Club,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,9,9,Al Masry,Al Masry,MAS,Al Masry SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,10,10,Modern Future,Modern Future,MOF,Modern Future FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,11,11,Al Mokawloon Al Arab,Al Mokawloon Al Arab,MOK,Al Mokawloon Al Arab SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,12,12,National Bank of Egypt,National Bank of Egypt,NBE,National Bank of Egypt SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,13,13,Pharco,Pharco,PHA,Pharco FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,14,14,Pyramids,Pyramids,PYR,Pyramids FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,15,15,Smouha,Smouha,SMO,Smouha SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,16,16,Tala'ea El Gaish,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,17,17,Zamalek,Zamalek,ZAM,Zamalek SC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2023-24,regular_season,1,18,18,ZED,ZED,ZED,ZED FC,—,diagonal,egyptian_premier_league_202324_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,1,1,Al Ahly,Al Ahly,AHL,Al Ahly SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,1,3,Al Ahly,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,6,Al Ahly,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,7,Al Ahly,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,9,Al Ahly,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,10,Al Ahly,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,11,Al Ahly,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,13,Al Ahly,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,1,18,Al Ahly,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,1,Ceramica Cleopatra,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,2,Ceramica Cleopatra,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,2,4,Ceramica Cleopatra,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,5,Ceramica Cleopatra,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,6,Ceramica Cleopatra,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,11,Ceramica Cleopatra,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,14,Ceramica Cleopatra,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,16,Ceramica Cleopatra,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,17,Ceramica Cleopatra,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,2,18,Ceramica Cleopatra,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,2,ENPPI,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,3,ENPPI,ENPPI,ENP,ENPPI SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,3,4,ENPPI,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,5,ENPPI,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,6,ENPPI,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,9,ENPPI,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,10,ENPPI,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,12,ENPPI,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,13,ENPPI,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,3,18,ENPPI,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,1,Ghazl El Mahalla,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,4,Ghazl El Mahalla,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,4,5,Ghazl El Mahalla,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,7,Ghazl El Mahalla,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,12,Ghazl El Mahalla,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,13,Ghazl El Mahalla,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,14,Ghazl El Mahalla,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,15,Ghazl El Mahalla,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,4,18,Ghazl El Mahalla,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,1,El Gouna,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,5,El Gouna,El Gouna,GOU,El Gouna FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,5,8,El Gouna,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,9,El Gouna,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,10,El Gouna,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,12,El Gouna,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,13,El Gouna,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,15,El Gouna,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,16,El Gouna,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,5,17,El Gouna,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,4,Haras El Hodoud,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,5,Haras El Hodoud,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,6,Haras El Hodoud,Haras El Hodoud,HRS,Haras El Hodoud SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,6,7,Haras El Hodoud,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,8,Haras El Hodoud,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,11,Haras El Hodoud,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,12,Haras El Hodoud,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,14,Haras El Hodoud,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,17,Haras El Hodoud,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,6,18,Haras El Hodoud,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,2,Ismaily,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,3,Ismaily,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,5,Ismaily,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,7,Ismaily,Ismaily,ISM,Ismaily SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,7,8,Ismaily,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,9,Ismaily,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,10,Ismaily,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,11,Ismaily,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,17,Ismaily,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,7,18,Ismaily,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,1,Al Ittihad,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,2,Al Ittihad,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,3,Al Ittihad,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,4,Al Ittihad,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,8,Al Ittihad,Al Ittihad,ITH,Al Ittihad Alexandria Club,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,8,11,Al Ittihad,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,12,Al Ittihad,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,13,Al Ittihad,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,8,17,Al Ittihad,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,2,Al Masry,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,4,Al Masry,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,6,Al Masry,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,8,Al Masry,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,9,Al Masry,Al Masry,MAS,Al Masry SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,9,12,Al Masry,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,15,Al Masry,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,16,Al Masry,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,17,Al Masry,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,9,18,Al Masry,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,2,Modern Sport,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,4,Modern Sport,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,6,Modern Sport,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,8,Modern Sport,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,9,Modern Sport,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,10,Modern Sport,Modern Sport,MOD,Modern Sport FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,10,12,Modern Sport,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,13,Modern Sport,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,10,15,Modern Sport,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,3,National Bank of Egypt,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,4,National Bank of Egypt,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,5,National Bank of Egypt,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,9,National Bank of Egypt,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,10,National Bank of Egypt,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,11,National Bank of Egypt,National Bank of Egypt,NBE,National Bank of Egypt SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,11,14,National Bank of Egypt,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,15,National Bank of Egypt,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,16,National Bank of Egypt,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,11,17,National Bank of Egypt,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,1,Petrojet,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,2,Petrojet,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,7,Petrojet,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,11,Petrojet,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,12,Petrojet,Petrojet,PET,Petrojet SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,12,14,Petrojet,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,16,Petrojet,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,17,Petrojet,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,12,18,Petrojet,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,2,Pharco,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,6,Pharco,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,7,Pharco,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,9,Pharco,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,11,Pharco,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,12,Pharco,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,13,Pharco,Pharco,PHA,Pharco FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,13,14,Pharco,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,13,16,Pharco,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,1,Pyramids,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,3,Pyramids,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,5,Pyramids,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,7,Pyramids,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,8,Pyramids,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,9,Pyramids,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,10,Pyramids,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,14,Pyramids,Pyramids,PYR,Pyramids FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,14,15,Pyramids,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,14,18,Pyramids,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,1,Smouha,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,2,Smouha,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,3,Smouha,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,6,Smouha,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,7,Smouha,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,8,Smouha,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,12,Smouha,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,13,Smouha,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,15,15,Smouha,Smouha,SMO,Smouha SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,15,16,Smouha,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,1,Tala'ea El Gaish,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,3,Tala'ea El Gaish,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,4,Tala'ea El Gaish,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,6,Tala'ea El Gaish,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,7,Tala'ea El Gaish,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,8,Tala'ea El Gaish,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,10,Tala'ea El Gaish,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,14,Tala'ea El Gaish,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,16,16,Tala'ea El Gaish,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,17,1,Zamalek,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,3,Zamalek,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,4,Zamalek,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,10,Zamalek,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,13,Zamalek,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,14,Zamalek,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,15,Zamalek,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,16,Zamalek,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,17,17,Zamalek,Zamalek,ZAM,Zamalek SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,regular_season,1,18,5,ZED,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,8,ZED,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,10,ZED,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,11,ZED,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,13,ZED,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,15,ZED,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,16,ZED,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,17,ZED,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,regular_season,1,18,18,ZED,ZED,ZED,ZED FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,1,1,Al Ahly,Al Ahly,AHL,Al Ahly SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,1,2,Al Ahly,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,1,6,Al Ahly,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,1,8,Al Ahly,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,1,9,Al Ahly,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,2,2,Ceramica Cleopatra,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,2,4,Ceramica Cleopatra,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,2,6,Ceramica Cleopatra,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,2,7,Ceramica Cleopatra,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,3,1,Haras El Hodoud,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,3,2,Haras El Hodoud,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,3,3,Haras El Hodoud,Haras El Hodoud,HRS,Haras El Hodoud SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,3,4,Haras El Hodoud,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,3,7,Haras El Hodoud,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,4,1,Al Masry,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,4,4,Al Masry,Al Masry,MAS,Al Masry SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,4,5,Al Masry,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,4,7,Al Masry,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,4,8,Al Masry,Pyramids,PYR,Pyramids FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,5,1,National Bank of Egypt,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,5,2,National Bank of Egypt,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,5,3,National Bank of Egypt,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,5,5,National Bank of Egypt,National Bank of Egypt,NBE,National Bank of Egypt SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,5,6,National Bank of Egypt,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,5,7,National Bank of Egypt,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,6,3,Petrojet,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,6,4,Petrojet,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,6,6,Petrojet,Petrojet,PET,Petrojet SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,6,7,Petrojet,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,7,1,Pharco,Al Ahly,AHL,Al Ahly SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,7,7,Pharco,Pharco,PHA,Pharco FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,7,9,Pharco,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,2,Pyramids,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,3,Pyramids,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,5,Pyramids,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,6,Pyramids,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,7,Pyramids,Pharco,PHA,Pharco FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,8,8,Pyramids,Pyramids,PYR,Pyramids FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,championship_round,2,8,9,Pyramids,Zamalek,ZAM,Zamalek SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,2,Zamalek,Ceramica Cleopatra,CER,Ceramica Cleopatra FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,3,Zamalek,Haras El Hodoud,HRS,Haras El Hodoud SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,4,Zamalek,Al Masry,MAS,Al Masry SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,5,Zamalek,National Bank of Egypt,NBE,National Bank of Egypt SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,6,Zamalek,Petrojet,PET,Petrojet SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,championship_round,2,9,9,Zamalek,Zamalek,ZAM,Zamalek SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,1,1,ENPPI,ENPPI,ENP,ENPPI SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,1,4,ENPPI,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,1,5,ENPPI,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,1,7,ENPPI,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,1,8,ENPPI,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,2,1,Ghazl El Mahalla,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,2,2,Ghazl El Mahalla,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,2,5,Ghazl El Mahalla,Al Ittihad,ITH,Al Ittihad Alexandria Club,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,2,6,Ghazl El Mahalla,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,2,8,Ghazl El Mahalla,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,3,1,El Gouna,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,3,2,El Gouna,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,3,3,El Gouna,El Gouna,GOU,El Gouna FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,3,4,El Gouna,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,3,9,El Gouna,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,4,2,Ismaily,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,4,4,Ismaily,Ismaily,ISM,Ismaily SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,4,7,Ismaily,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,4,8,Ismaily,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,3,Al Ittihad,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,4,Al Ittihad,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,5,Al Ittihad,Al Ittihad,ITH,Al Ittihad Alexandria Club,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,5,6,Al Ittihad,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,7,Al Ittihad,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,8,Al Ittihad,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,5,9,Al Ittihad,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,6,1,Modern Sport,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,6,3,Modern Sport,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,6,4,Modern Sport,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,6,6,Modern Sport,Modern Sport,MOD,Modern Sport FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,6,8,Modern Sport,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,6,9,Modern Sport,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,7,2,Smouha,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,7,3,Smouha,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,7,6,Smouha,Modern Sport,MOD,Modern Sport FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,7,7,Smouha,Smouha,SMO,Smouha SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,7,9,Smouha,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,8,3,Tala'ea El Gaish,El Gouna,GOU,El Gouna FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,8,7,Tala'ea El Gaish,Smouha,SMO,Smouha SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,8,8,Tala'ea El Gaish,Tala'ea El Gaish,TGS,Tala'ea El Gaish SC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself
+2024-25,relegation_round,3,8,9,Tala'ea El Gaish,ZED,ZED,ZED FC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,9,1,ZED,ENPPI,ENP,ENPPI SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,9,2,ZED,Ghazl El Mahalla,GMH,Ghazl El Mahalla SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,9,4,ZED,Ismaily,ISM,Ismaily SC,,empty,egyptian_premier_league_202425_2026-11-23.html,empty_cell_match_not_played
+2024-25,relegation_round,3,9,9,ZED,ZED,ZED,ZED FC,,diagonal,egyptian_premier_league_202425_2026-11-23.html,diagonal_cell_team_vs_itself

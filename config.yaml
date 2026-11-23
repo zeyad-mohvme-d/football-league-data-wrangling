@@ -1,0 +1,102 @@
+# =====================================================================
+# Project 15 - Football League Results & Team Dataset
+# Central configuration: every path, address, date range, retry/timeout
+# setting and threshold used by the pipeline lives here (no magic numbers
+# in the code). Change a value and re-run one stage, e.g.
+#     python -m src.pipeline --stage cleaning
+# =====================================================================
+
+project:
+  name: "Football League Results & Team Dataset"
+  team: "team_XX"                 # replace XX with your team number
+  # Personal twist given by the instructor. Changing the league code or the
+  # season list here changes which raw files are downloaded and analysed.
+  personal_twist:
+    european_league_code: "E0"    # football-data.co.uk code (E0 = English Premier League)
+    european_league_name: "English Premier League"
+    european_country: "England"
+
+paths:
+  raw: "data/raw"
+  manifest: "data/raw/MANIFEST.csv"
+  raw_sample: "data/raw_sample"   # used only by --download-sample (never touches raw)
+  interim: "data/interim"
+  rejected: "data/rejected"
+  final: "data/final"
+  reports: "reports"
+  figures: "reports/figures"
+  logs: "logs/pipeline.log"
+  reference: "reference"
+
+http:
+  # Descriptive User-Agent with a contact e-mail (scraping ethics rule).
+  # Put your team's real contact address here before the defense.
+  user_agent: "HNU-DataWrangling-Project15-Bot/1.0 (university course project; contact: team-contact@example.com)"
+  timeout_seconds: 30
+  max_retries: 5                  # attempts per request before giving up
+  backoff_base_seconds: 2         # wait = base * 2**(attempt-1)  -> 2, 4, 8, 16 s
+  retry_status_codes: [429, 500, 502, 503, 504]
+  scrape_delay_seconds: 1.5       # >= 1 s between Wikipedia requests (ethics rule)
+  api_delay_seconds: 2.2          # TheSportsDB free tier allows ~30 requests/minute
+
+sources:
+  football_data:
+    description: "football-data.co.uk season result files (CSV download)"
+    landing_page: "https://www.football-data.co.uk/data.php"
+    url_template: "https://www.football-data.co.uk/mmz4281/{season_code}/{league_code}.csv"
+    seasons: ["1516", "1617", "1718", "1819", "1920", "2021", "2122", "2223", "2324", "2425"]
+    # Explicit day-first format per season (never let pandas guess).
+    # 2016-17 is the season that uses a two-digit year.
+    date_formats:
+      "1516": "%d/%m/%Y"
+      "1617": "%d/%m/%y"
+      "1718": "%d/%m/%Y"
+      "1819": "%d/%m/%Y"
+      "1920": "%d/%m/%Y"
+      "2021": "%d/%m/%Y"
+      "2122": "%d/%m/%Y"
+      "2223": "%d/%m/%Y"
+      "2324": "%d/%m/%Y"
+      "2425": "%d/%m/%Y"
+    local_timezone: "Europe/London"   # kick-off times in the files are UK local time
+    encoding: "latin-1"
+
+  wikipedia:
+    description: "Wikipedia Egyptian Premier League season pages (results grid, scraped)"
+    url_template: "https://en.wikipedia.org/wiki/{season_title}_Egyptian_Premier_League"
+    seasons: ["2021–22", "2022–23", "2023–24", "2024–25"]   # en dash, as in the page titles
+    grid_marker: "Home \\ Away"      # text in the top-left cell of every results grid
+
+  thesportsdb:
+    description: "TheSportsDB free JSON API (team details: stadium, founding year)"
+    docs: "https://www.thesportsdb.com/free_sports_api"
+    base_url: "https://www.thesportsdb.com/api/v1/json/{api_key}"
+    api_key: "123"                  # public free test key (the old key '3' is disabled)
+    league_names:
+      ENG: "English Premier League"
+      EGY: "Egyptian Premier League"
+    # countries whose clubs may play in each league (Cardiff and Swansea are Welsh
+    # clubs in the English league - filtering on "England" alone wrongly drops them)
+    countries:
+      ENG: ["England", "Wales"]
+      EGY: ["Egypt"]
+
+dates:
+  # A match is inside its season when its date falls in this window
+  # (start year July 1 -> end year July 31; covers the COVID-delayed 2019-20 end).
+  season_window_start: "07-01"
+  season_window_end: "07-31"
+
+thresholds:
+  fuzzy_auto_accept: 0.90         # score >= this -> accepted automatically
+  fuzzy_review_min: 0.75          # review band [0.75, 0.90) -> decision taken from the review file
+  founded_year_min: 1850
+  max_goals_one_team: 15          # physically plausible upper bound for one side in a league match
+  form_window: 5                  # number of most recent matches in the 'recent form' string
+  points_win: 3
+  points_draw: 1
+
+analysis:
+  points_race_league: "ENG"
+  points_race_season: "2024-25"
+  points_race_top_n: 5

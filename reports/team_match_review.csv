@@ -1,0 +1,12 @@
+league,raw_name,api_query,candidate_team,matched_on,score,decision,reviewer_note
+EGY,Al Ittihad,Al Ittihad Alexandria,Al Ittihad Alexandria,Al Ittihad Alexandria,0.85,accept,"Ambiguous name (Al Ittihad also exists in Saudi Arabia, Libya, Syria); candidate is in country Egypt, plays at Alexandria Stadium and the Wikipedia grid header links 'Al Ittihad Alexandria Club' - same club"
+ENG,Cardiff,Cardiff City,Cardiff City,Cardiff City,0.85,accept,"Only club named Cardiff in the candidate pool; Cardiff City Stadium, Welsh club that played in the 2018-19 Premier League"
+ENG,Huddersfield,Huddersfield Town,Huddersfield Town,Huddersfield Town,0.85,accept,Huddersfield Town is the only Huddersfield club; promoted to the Premier League 2017-18
+ENG,Hull,Hull City,Hull City,Hull City,0.85,accept,Kingston upon Hull location; Hull City played the 2016-17 Premier League season
+ENG,Ipswich,Ipswich Town,Ipswich Town,Ipswich Town,0.85,accept,"Portman Road, Ipswich; promoted for 2024-25"
+ENG,Leeds,Leeds United,Leeds United,Leeds United,0.85,accept,"Elland Road, Leeds; Premier League 2020-21 to 2022-23"
+ENG,Leicester,Leicester City,Leicester City,Leicester City,0.85,accept,King Power Stadium; champions 2015-16 in our data
+ENG,Luton,Luton Town,Luton Town,Luton Town,0.85,accept,"Kenilworth Road, Luton; Premier League 2023-24"
+ENG,Newcastle,Newcastle United,Newcastle United,Newcastle United,0.85,accept,"St James Park, Newcastle upon Tyne"
+ENG,Norwich,Norwich City,Norwich City,Norwich City,0.85,accept,"Carrow Road, Norwich"
+ENG,Stoke,Stoke City,Stoke City,Stoke City,0.85,accept,"bet365 Stadium, Stoke-on-Trent; Premier League until 2017-18"

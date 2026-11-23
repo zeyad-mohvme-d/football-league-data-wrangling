@@ -1,0 +1,273 @@
+league,season,rank,team_id,team_name,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,recent_form
+EGY,2021-22,1,EGY-zamalek,Zamalek,34,24,5,5,62,29,33,77,
+EGY,2021-22,2,EGY-pyramids,Pyramids,34,22,5,7,56,25,31,71,
+EGY,2021-22,3,EGY-al-ahly,Al Ahly,34,20,10,4,62,21,41,70,
+EGY,2021-22,4,EGY-modern-sport,Modern Sport,34,16,8,10,49,34,15,56,
+EGY,2021-22,5,EGY-talaea-el-gaish,Tala'ea El Gaish,34,14,14,6,27,24,3,56,
+EGY,2021-22,6,EGY-national-bank-of-egypt,National Bank of Egypt,34,11,13,10,40,41,-1,46,
+EGY,2021-22,7,EGY-smouha,Smouha,34,10,15,9,42,45,-3,45,
+EGY,2021-22,8,EGY-pharco,Pharco,34,9,15,10,21,22,-1,42,
+EGY,2021-22,9,EGY-enppi,ENPPI,34,8,15,11,37,39,-2,39,
+EGY,2021-22,10,EGY-al-masry,Al Masry,34,8,14,12,40,41,-1,38,
+EGY,2021-22,11,EGY-al-mokawloon-al-arab,Al-Mokawloon al-Arab,34,8,14,12,30,31,-1,38,
+EGY,2021-22,12,EGY-al-ittihad-alexandria,Al Ittihad Alexandria,34,9,11,14,40,52,-12,38,
+EGY,2021-22,13,EGY-ismaily,Ismaily,34,9,11,14,27,39,-12,38,
+EGY,2021-22,14,EGY-ceramica-cleopatra,Ceramica Cleopatra,34,7,16,11,34,41,-7,37,
+EGY,2021-22,15,EGY-ghazl-el-mahalla,Ghazl El Mahalla,34,7,15,12,26,37,-11,36,
+EGY,2021-22,16,EGY-el-gouna,El Gouna,34,9,9,16,33,46,-13,36,
+EGY,2021-22,17,EGY-eastern-company,Eastern Company,34,7,12,15,33,56,-23,33,
+EGY,2021-22,18,EGY-misr-lel-makkasa,Misr Lel Makkasa,34,2,10,22,12,48,-36,16,
+EGY,2022-23,1,EGY-al-ahly,Al Ahly,34,25,8,1,63,12,51,83,
+EGY,2022-23,2,EGY-pyramids,Pyramids,34,22,7,5,59,25,34,73,
+EGY,2022-23,3,EGY-zamalek,Zamalek,34,17,9,8,52,36,16,60,
+EGY,2022-23,4,EGY-modern-sport,Modern Sport,34,15,13,6,34,23,11,58,
+EGY,2022-23,5,EGY-al-masry,Al Masry,34,11,15,8,34,33,1,48,
+EGY,2022-23,6,EGY-enppi,ENPPI,34,13,6,15,34,40,-6,45,
+EGY,2022-23,7,EGY-al-mokawloon-al-arab,Al-Mokawloon al-Arab,34,9,17,8,35,33,2,44,
+EGY,2022-23,8,EGY-al-ittihad-alexandria,Al Ittihad Alexandria,34,12,7,15,36,43,-7,43,
+EGY,2022-23,9,EGY-pharco,Pharco,34,9,15,10,32,35,-3,42,
+EGY,2022-23,10,EGY-smouha,Smouha,34,10,12,12,36,43,-7,42,
+EGY,2022-23,11,EGY-ismaily,Ismaily,34,9,13,12,35,38,-3,40,
+EGY,2022-23,12,EGY-national-bank-of-egypt,National Bank of Egypt,34,9,12,13,35,40,-5,39,
+EGY,2022-23,13,EGY-ceramica-cleopatra,Ceramica Cleopatra,34,7,16,11,31,32,-1,37,
+EGY,2022-23,14,EGY-talaea-el-gaish,Tala'ea El Gaish,34,8,12,14,32,45,-13,36,
+EGY,2022-23,15,EGY-el-dakhleya,El Dakhleya,34,7,14,13,32,43,-11,35,
+EGY,2022-23,16,EGY-aswan-sc,Aswan SC,34,8,9,17,31,45,-14,33,
+EGY,2022-23,17,EGY-ghazl-el-mahalla,Ghazl El Mahalla,34,8,9,17,26,47,-21,33,
+EGY,2022-23,18,EGY-haras-el-hodoud,Haras El Hodoud,34,5,10,19,21,45,-24,25,
+EGY,2023-24,1,EGY-al-ahly,Al Ahly,34,27,4,3,75,28,47,85,
+EGY,2023-24,2,EGY-pyramids,Pyramids,34,24,7,3,62,27,35,79,
+EGY,2023-24,3,EGY-zamalek,Zamalek,34,17,8,9,53,37,16,59,
+EGY,2023-24,4,EGY-al-masry,Al Masry,34,16,7,11,41,39,2,55,
+EGY,2023-24,5,EGY-modern-sport,Modern Sport,34,14,12,8,40,28,12,54,
+EGY,2023-24,6,EGY-smouha,Smouha,34,15,9,10,39,35,4,54,
+EGY,2023-24,7,EGY-zed,ZED,34,13,12,9,48,35,13,51,
+EGY,2023-24,8,EGY-ceramica-cleopatra,Ceramica Cleopatra,34,12,10,12,51,42,9,46,
+EGY,2023-24,9,EGY-enppi,ENPPI,34,11,12,11,38,37,1,45,
+EGY,2023-24,10,EGY-talaea-el-gaish,Tala'ea El Gaish,34,10,12,12,30,40,-10,42,
+EGY,2023-24,11,EGY-al-ittihad-alexandria,Al Ittihad Alexandria,34,9,14,11,30,42,-12,41,
+EGY,2023-24,12,EGY-el-gouna,El Gouna,34,9,12,13,32,44,-12,39,
+EGY,2023-24,13,EGY-national-bank-of-egypt,National Bank of Egypt,34,9,9,16,46,45,1,36,
+EGY,2023-24,14,EGY-ismaily,Ismaily,34,7,12,15,33,43,-10,33,
+EGY,2023-24,15,EGY-pharco,Pharco,34,6,15,13,32,43,-11,33,
+EGY,2023-24,16,EGY-baladiyat-el-mahalla,Baladiyat El Mahalla,34,7,7,20,31,65,-34,28,
+EGY,2023-24,17,EGY-al-mokawloon-al-arab,Al-Mokawloon al-Arab,34,5,11,18,32,57,-25,26,
+EGY,2023-24,18,EGY-el-dakhleya,El Dakhleya,34,3,11,20,17,43,-26,20,
+EGY,2024-25,1,EGY-al-ahly,Al Ahly,25,17,7,1,52,18,34,58,
+EGY,2024-25,2,EGY-pyramids,Pyramids,25,17,5,3,47,20,27,56,
+EGY,2024-25,3,EGY-zamalek,Zamalek,25,13,8,4,44,22,22,47,
+EGY,2024-25,4,EGY-al-masry,Al Masry,25,11,9,5,29,20,9,42,
+EGY,2024-25,5,EGY-national-bank-of-egypt,National Bank of Egypt,25,10,8,7,35,30,5,38,
+EGY,2024-25,6,EGY-ceramica-cleopatra,Ceramica Cleopatra,25,10,7,8,38,33,5,37,
+EGY,2024-25,7,EGY-zed,ZED,25,6,14,5,24,18,6,32,
+EGY,2024-25,8,EGY-pharco,Pharco,25,8,8,9,25,35,-10,32,
+EGY,2024-25,9,EGY-el-gouna,El Gouna,25,8,6,11,20,22,-2,30,
+EGY,2024-25,10,EGY-talaea-el-gaish,Tala'ea El Gaish,25,6,11,8,18,24,-6,29,
+EGY,2024-25,11,EGY-enppi,ENPPI,25,6,9,10,18,26,-8,27,
+EGY,2024-25,12,EGY-petrojet,Petrojet,25,6,9,10,24,35,-11,27,
+EGY,2024-25,13,EGY-al-ittihad-alexandria,Al Ittihad Alexandria,25,5,11,9,14,21,-7,26,
+EGY,2024-25,14,EGY-modern-sport,Modern Sport,25,6,8,11,21,31,-10,26,
+EGY,2024-25,15,EGY-smouha,Smouha,25,6,7,12,15,28,-13,25,
+EGY,2024-25,16,EGY-haras-el-hodoud,Haras El Hodoud,25,6,6,13,20,35,-15,24,
+EGY,2024-25,17,EGY-ismaily,Ismaily,25,5,8,12,18,28,-10,23,
+EGY,2024-25,18,EGY-ghazl-el-mahalla,Ghazl El Mahalla,25,6,5,14,20,36,-16,23,
+ENG,2015-16,1,ENG-leicester-city,Leicester City,38,23,12,3,68,36,32,81,DWDWD
+ENG,2015-16,2,ENG-arsenal,Arsenal,38,20,11,7,65,36,29,71,WDWDW
+ENG,2015-16,3,ENG-tottenham-hotspur,Tottenham Hotspur,38,19,13,6,69,35,34,70,WDDLL
+ENG,2015-16,4,ENG-manchester-city,Manchester City,38,19,9,10,71,41,30,66,DWLDD
+ENG,2015-16,5,ENG-manchester-united,Manchester United,38,19,9,10,49,35,14,66,WDWLW
+ENG,2015-16,6,ENG-southampton,Southampton,38,18,9,11,59,41,18,63,DWWWW
+ENG,2015-16,7,ENG-west-ham-united,West Ham United,38,16,14,8,65,51,14,62,WWLWL
+ENG,2015-16,8,ENG-liverpool,Liverpool,38,16,12,10,63,50,13,60,DLWDD
+ENG,2015-16,9,ENG-stoke-city,Stoke City,38,14,9,15,41,55,-14,51,LLDLW
+ENG,2015-16,10,ENG-chelsea,Chelsea,38,12,14,12,59,53,6,50,WDLDD
+ENG,2015-16,11,ENG-everton,Everton,38,11,14,13,59,55,4,47,LWLLW
+ENG,2015-16,12,ENG-swansea-city,Swansea City,38,12,11,15,42,52,-10,47,LLWWD
+ENG,2015-16,13,ENG-watford,Watford,38,12,9,17,40,50,-10,45,LWLLD
+ENG,2015-16,14,ENG-west-bromwich-albion,West Bromwich Albion,38,10,13,15,34,48,-14,43,LDLDD
+ENG,2015-16,15,ENG-crystal-palace,Crystal Palace,38,11,9,18,39,51,-12,42,DLLWL
+ENG,2015-16,16,ENG-bournemouth,Bournemouth,38,11,9,18,45,67,-22,42,LLLDL
+ENG,2015-16,17,ENG-sunderland,Sunderland,38,9,12,17,48,62,-14,39,DDWWD
+ENG,2015-16,18,ENG-newcastle-united,Newcastle United,38,9,10,19,44,65,-21,37,DDWDW
+ENG,2015-16,19,ENG-norwich-city,Norwich City,38,9,7,22,39,67,-28,34,LLLWL
+ENG,2015-16,20,ENG-aston-villa,Aston Villa,38,3,8,27,27,76,-49,17,LLLDL
+ENG,2016-17,1,ENG-chelsea,Chelsea,38,30,3,5,85,33,52,93,WWWWW
+ENG,2016-17,2,ENG-tottenham-hotspur,Tottenham Hotspur,38,26,8,4,86,26,60,86,WLWWW
+ENG,2016-17,3,ENG-manchester-city,Manchester City,38,23,9,6,80,39,41,78,DWWWW
+ENG,2016-17,4,ENG-liverpool,Liverpool,38,22,10,6,78,42,36,76,LWDWW
+ENG,2016-17,5,ENG-arsenal,Arsenal,38,23,6,9,77,44,33,75,WWWWW
+ENG,2016-17,6,ENG-manchester-united,Manchester United,38,18,15,5,54,29,25,69,DLLDW
+ENG,2016-17,7,ENG-everton,Everton,38,17,10,11,62,44,18,61,DLLWL
+ENG,2016-17,8,ENG-southampton,Southampton,38,12,10,16,41,48,-7,46,DLWDL
+ENG,2016-17,9,ENG-bournemouth,Bournemouth,38,12,10,16,55,67,-12,46,WWDWD
+ENG,2016-17,10,ENG-west-bromwich-albion,West Bromwich Albion,38,12,9,17,43,51,-8,45,LDLLL
+ENG,2016-17,11,ENG-west-ham-united,West Ham United,38,12,9,17,47,64,-17,45,DDWLW
+ENG,2016-17,12,ENG-leicester-city,Leicester City,38,12,8,18,48,63,-15,44,WWLLD
+ENG,2016-17,13,ENG-stoke-city,Stoke City,38,11,11,16,41,56,-15,44,LDDLW
+ENG,2016-17,14,ENG-crystal-palace,Crystal Palace,38,12,5,21,50,63,-13,41,LLLWL
+ENG,2016-17,15,ENG-swansea-city,Swansea City,38,12,5,21,45,70,-25,41,WDWWW
+ENG,2016-17,16,ENG-burnley,Burnley,38,11,7,20,39,55,-16,40,LWDLL
+ENG,2016-17,17,ENG-watford,Watford,38,11,7,20,40,68,-28,40,LLLLL
+ENG,2016-17,18,ENG-hull-city,Hull City,38,9,7,22,37,80,-43,34,WDLLL
+ENG,2016-17,19,ENG-middlesbrough,Middlesbrough,38,5,13,20,27,53,-26,28,WDLLL
+ENG,2016-17,20,ENG-sunderland,Sunderland,38,6,6,26,29,69,-40,24,LWLLL
+ENG,2017-18,1,ENG-manchester-city,Manchester City,38,32,4,2,106,27,79,100,WWDWW
+ENG,2017-18,2,ENG-manchester-united,Manchester United,38,25,6,7,68,28,40,81,WWLDW
+ENG,2017-18,3,ENG-tottenham-hotspur,Tottenham Hotspur,38,23,8,7,74,36,38,77,DWLWW
+ENG,2017-18,4,ENG-liverpool,Liverpool,38,21,12,5,84,38,46,75,WDDLW
+ENG,2017-18,5,ENG-chelsea,Chelsea,38,21,7,10,62,38,24,70,WWWDL
+ENG,2017-18,6,ENG-arsenal,Arsenal,38,19,6,13,74,51,23,63,WLWLW
+ENG,2017-18,7,ENG-burnley,Burnley,38,14,12,12,36,39,-3,54,LDDLL
+ENG,2017-18,8,ENG-everton,Everton,38,13,10,15,44,58,-14,49,DWWDL
+ENG,2017-18,9,ENG-leicester-city,Leicester City,38,12,11,15,56,60,-4,47,DLLWL
+ENG,2017-18,10,ENG-newcastle-united,Newcastle United,38,12,8,18,39,47,-8,44,LLLLW
+ENG,2017-18,11,ENG-crystal-palace,Crystal Palace,38,11,11,16,45,55,-10,44,WDWWW
+ENG,2017-18,12,ENG-bournemouth,Bournemouth,38,11,11,16,45,61,-16,44,LLLWW
+ENG,2017-18,13,ENG-west-ham-united,West Ham United,38,10,12,16,48,68,-20,42,LLWDW
+ENG,2017-18,14,ENG-watford,Watford,38,11,8,19,44,64,-20,41,LDLWL
+ENG,2017-18,15,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,9,13,16,34,54,-20,40,DDWLL
+ENG,2017-18,16,ENG-huddersfield-town,Huddersfield Town,38,9,10,19,28,58,-30,37,WLDDL
+ENG,2017-18,17,ENG-southampton,Southampton,38,7,15,16,37,56,-19,36,DWDWL
+ENG,2017-18,18,ENG-swansea-city,Swansea City,38,8,9,21,28,56,-28,33,LLLLL
+ENG,2017-18,19,ENG-stoke-city,Stoke City,38,7,12,19,35,68,-33,33,DDDLW
+ENG,2017-18,20,ENG-west-bromwich-albion,West Bromwich Albion,38,6,13,19,31,56,-25,31,WDWWL
+ENG,2018-19,1,ENG-manchester-city,Manchester City,38,32,2,4,95,23,72,98,WWWWW
+ENG,2018-19,2,ENG-liverpool,Liverpool,38,30,7,1,89,22,67,97,WWWWW
+ENG,2018-19,3,ENG-chelsea,Chelsea,38,21,9,8,63,39,24,72,LDDWD
+ENG,2018-19,4,ENG-tottenham-hotspur,Tottenham Hotspur,38,23,2,13,67,39,28,71,LWLLD
+ENG,2018-19,5,ENG-arsenal,Arsenal,38,21,7,10,73,51,22,70,LLLDW
+ENG,2018-19,6,ENG-manchester-united,Manchester United,38,19,9,10,65,54,11,66,LLDDL
+ENG,2018-19,7,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,16,9,13,47,46,1,57,DWWWL
+ENG,2018-19,8,ENG-everton,Everton,38,15,9,14,54,46,8,54,LWDWD
+ENG,2018-19,9,ENG-leicester-city,Leicester City,38,15,7,16,51,48,3,52,LDWLD
+ENG,2018-19,10,ENG-west-ham-united,West Ham United,38,15,7,16,52,55,-3,52,LDWWW
+ENG,2018-19,11,ENG-watford,Watford,38,14,8,16,52,59,-7,50,WDLLL
+ENG,2018-19,12,ENG-crystal-palace,Crystal Palace,38,14,7,17,51,53,-2,49,LWDWW
+ENG,2018-19,13,ENG-newcastle-united,Newcastle United,38,12,9,17,42,48,-6,45,WWDLW
+ENG,2018-19,14,ENG-bournemouth,Bournemouth,38,13,6,19,56,70,-14,45,WLDWL
+ENG,2018-19,15,ENG-burnley,Burnley,38,11,7,20,45,68,-23,40,WDLLL
+ENG,2018-19,16,ENG-southampton,Southampton,38,9,12,17,45,65,-20,39,LDDLD
+ENG,2018-19,17,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,9,9,20,35,60,-25,36,DLDDL
+ENG,2018-19,18,ENG-cardiff-city,Cardiff City,38,10,4,24,34,69,-35,34,WLLLW
+ENG,2018-19,19,ENG-fulham,Fulham,38,7,5,26,34,81,-47,26,WWWLL
+ENG,2018-19,20,ENG-huddersfield-town,Huddersfield Town,38,3,7,28,22,76,-54,16,LLLDD
+ENG,2019-20,1,ENG-liverpool,Liverpool,38,32,3,3,85,33,52,99,WDLWW
+ENG,2019-20,2,ENG-manchester-city,Manchester City,38,26,3,9,102,35,67,81,WWWWW
+ENG,2019-20,3,ENG-manchester-united,Manchester United,38,18,12,8,66,36,30,66,WDWDW
+ENG,2019-20,4,ENG-chelsea,Chelsea,38,20,6,12,69,54,15,66,WLWLW
+ENG,2019-20,5,ENG-leicester-city,Leicester City,38,18,8,12,67,41,26,62,DLWLL
+ENG,2019-20,6,ENG-tottenham-hotspur,Tottenham Hotspur,38,16,11,11,61,47,14,59,DWWWD
+ENG,2019-20,7,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,15,14,9,51,40,11,59,LWDWL
+ENG,2019-20,8,ENG-arsenal,Arsenal,38,14,14,10,56,48,8,56,DLWLW
+ENG,2019-20,9,ENG-sheffield-united,Sheffield United,38,14,12,12,39,39,0,54,WWLLL
+ENG,2019-20,10,ENG-burnley,Burnley,38,15,9,14,43,50,-7,54,WDDWL
+ENG,2019-20,11,ENG-southampton,Southampton,38,15,7,16,51,60,-9,52,DDDWW
+ENG,2019-20,12,ENG-everton,Everton,38,13,10,15,44,56,-12,49,DLDWL
+ENG,2019-20,13,ENG-newcastle-united,Newcastle United,38,11,11,16,38,58,-20,44,LLLDL
+ENG,2019-20,14,ENG-crystal-palace,Crystal Palace,38,11,10,17,31,50,-19,43,LLLLD
+ENG,2019-20,15,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,9,14,15,39,54,-15,41,LLDDW
+ENG,2019-20,16,ENG-west-ham-united,West Ham United,38,10,9,19,49,62,-13,39,LWWDD
+ENG,2019-20,17,ENG-aston-villa,Aston Villa,38,9,8,21,41,67,-26,35,LWDWD
+ENG,2019-20,18,ENG-bournemouth,Bournemouth,38,9,7,22,40,65,-25,34,DWLLW
+ENG,2019-20,19,ENG-watford,Watford,38,8,10,20,36,64,-28,34,WWLLL
+ENG,2019-20,20,ENG-norwich-city,Norwich City,38,5,6,27,26,75,-49,21,LLLLL
+ENG,2020-21,1,ENG-manchester-city,Manchester City,38,27,5,6,83,32,51,86,WLWLW
+ENG,2020-21,2,ENG-manchester-united,Manchester United,38,21,11,6,73,44,29,74,WLLDW
+ENG,2020-21,3,ENG-liverpool,Liverpool,38,20,9,9,68,42,26,69,WWWWW
+ENG,2020-21,4,ENG-chelsea,Chelsea,38,19,10,9,58,36,22,67,WWLWL
+ENG,2020-21,5,ENG-leicester-city,Leicester City,38,20,6,12,68,50,18,66,DLWLL
+ENG,2020-21,6,ENG-west-ham-united,West Ham United,38,19,8,11,62,47,15,65,WLDWW
+ENG,2020-21,7,ENG-tottenham-hotspur,Tottenham Hotspur,38,18,8,12,68,45,23,62,WLWLW
+ENG,2020-21,8,ENG-arsenal,Arsenal,38,18,7,13,55,39,16,61,WWWWW
+ENG,2020-21,9,ENG-leeds-united,Leeds United,38,18,5,15,62,54,8,59,LWWWW
+ENG,2020-21,10,ENG-everton,Everton,38,17,8,13,47,48,-1,59,WDLWL
+ENG,2020-21,11,ENG-aston-villa,Aston Villa,38,16,7,15,55,46,9,55,LDLWW
+ENG,2020-21,12,ENG-newcastle-united,Newcastle United,38,12,9,17,46,62,-16,45,LWLWW
+ENG,2020-21,13,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,12,9,17,36,52,-16,45,DWLLL
+ENG,2020-21,14,ENG-crystal-palace,Crystal Palace,38,12,8,18,41,66,-25,44,WLWLL
+ENG,2020-21,15,ENG-southampton,Southampton,38,12,7,19,47,68,-21,43,LWWLL
+ENG,2020-21,16,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,9,14,15,40,46,-6,41,WLDWL
+ENG,2020-21,17,ENG-burnley,Burnley,38,10,9,19,33,55,-22,39,LWLLL
+ENG,2020-21,18,ENG-fulham,Fulham,38,5,13,20,27,53,-26,28,LLLDL
+ENG,2020-21,19,ENG-west-bromwich-albion,West Bromwich Albion,38,5,11,22,35,76,-41,26,DLLLL
+ENG,2020-21,20,ENG-sheffield-united,Sheffield United,38,7,2,29,20,63,-43,23,LLWLW
+ENG,2021-22,1,ENG-manchester-city,Manchester City,38,29,6,3,99,26,73,93,WWWDW
+ENG,2021-22,2,ENG-liverpool,Liverpool,38,28,8,2,94,26,68,92,WDWWW
+ENG,2021-22,3,ENG-chelsea,Chelsea,38,21,11,6,76,33,43,74,LDWDW
+ENG,2021-22,4,ENG-tottenham-hotspur,Tottenham Hotspur,38,22,5,11,69,40,29,71,WDWWW
+ENG,2021-22,5,ENG-arsenal,Arsenal,38,22,3,13,61,48,13,69,WWLLW
+ENG,2021-22,6,ENG-manchester-united,Manchester United,38,16,10,12,57,57,0,58,LDWLL
+ENG,2021-22,7,ENG-west-ham-united,West Ham United,38,16,8,14,60,51,9,56,LLWDL
+ENG,2021-22,8,ENG-leicester-city,Leicester City,38,14,10,14,62,59,3,52,LWWDW
+ENG,2021-22,9,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,12,15,11,42,44,-2,51,DWWDW
+ENG,2021-22,10,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,15,6,17,38,43,-5,51,LDLDL
+ENG,2021-22,11,ENG-newcastle-united,Newcastle United,38,13,10,15,44,62,-18,49,WLLWW
+ENG,2021-22,12,ENG-crystal-palace,Crystal Palace,38,11,15,12,50,46,4,48,WWDLW
+ENG,2021-22,13,ENG-brentford,Brentford,38,13,7,18,48,56,-8,46,DLWWL
+ENG,2021-22,14,ENG-aston-villa,Aston Villa,38,13,6,19,52,54,-2,45,WLDDL
+ENG,2021-22,15,ENG-southampton,Southampton,38,9,13,16,43,67,-24,40,DLLLL
+ENG,2021-22,16,ENG-everton,Everton,38,11,6,21,43,66,-23,39,WDLWL
+ENG,2021-22,17,ENG-leeds-united,Leeds United,38,9,11,18,42,79,-37,38,LLLDW
+ENG,2021-22,18,ENG-burnley,Burnley,38,7,14,17,34,53,-19,35,WLLDL
+ENG,2021-22,19,ENG-watford,Watford,38,6,5,27,34,77,-43,23,LLDLL
+ENG,2021-22,20,ENG-norwich-city,Norwich City,38,5,7,26,23,84,-61,22,LLLDL
+ENG,2022-23,1,ENG-manchester-city,Manchester City,38,28,5,5,94,33,61,89,WWWDL
+ENG,2022-23,2,ENG-arsenal,Arsenal,38,26,6,6,88,43,45,84,WWLLW
+ENG,2022-23,3,ENG-manchester-united,Manchester United,38,23,6,9,58,43,15,75,LWWWW
+ENG,2022-23,4,ENG-newcastle-united,Newcastle United,38,19,14,5,68,33,35,71,LDWDD
+ENG,2022-23,5,ENG-liverpool,Liverpool,38,19,10,9,75,47,28,67,WWWDD
+ENG,2022-23,6,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,18,8,12,72,53,19,62,WLWDL
+ENG,2022-23,7,ENG-aston-villa,Aston Villa,38,18,7,13,51,46,5,61,LLWDW
+ENG,2022-23,8,ENG-tottenham-hotspur,Tottenham Hotspur,38,18,6,14,70,63,7,60,LWLLW
+ENG,2022-23,9,ENG-brentford,Brentford,38,15,14,9,58,46,12,59,WLWWW
+ENG,2022-23,10,ENG-fulham,Fulham,38,15,7,16,55,53,2,52,LWWDL
+ENG,2022-23,11,ENG-crystal-palace,Crystal Palace,38,11,12,15,40,49,-9,45,WLWDD
+ENG,2022-23,12,ENG-chelsea,Chelsea,38,11,11,16,38,47,-9,44,WDLLD
+ENG,2022-23,13,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,11,8,19,31,58,-27,41,LWLDL
+ENG,2022-23,14,ENG-west-ham-united,West Ham United,38,11,7,20,42,55,-13,40,LWLWL
+ENG,2022-23,15,ENG-bournemouth,Bournemouth,38,11,6,21,37,71,-34,39,WLLLL
+ENG,2022-23,16,ENG-nottingham-forest,Nottingham Forest,38,9,11,18,38,68,-30,38,LWDWD
+ENG,2022-23,17,ENG-everton,Everton,38,8,12,18,34,57,-23,36,DWLDW
+ENG,2022-23,18,ENG-leicester-city,Leicester City,38,9,7,22,51,68,-17,34,DLLDW
+ENG,2022-23,19,ENG-leeds-united,Leeds United,38,7,10,21,48,78,-30,31,LLDLL
+ENG,2022-23,20,ENG-southampton,Southampton,38,6,7,25,36,73,-37,25,LLLLD
+ENG,2023-24,1,ENG-manchester-city,Manchester City,38,28,7,3,96,34,62,91,WWWWW
+ENG,2023-24,2,ENG-arsenal,Arsenal,38,28,5,5,91,29,62,89,WWWWW
+ENG,2023-24,3,ENG-liverpool,Liverpool,38,24,10,4,86,41,45,82,LDWDW
+ENG,2023-24,4,ENG-aston-villa,Aston Villa,38,20,8,10,76,61,15,68,WDLDL
+ENG,2023-24,5,ENG-tottenham-hotspur,Tottenham Hotspur,38,20,6,12,74,61,13,66,LLWLW
+ENG,2023-24,6,ENG-chelsea,Chelsea,38,18,9,11,77,63,14,63,WWWWW
+ENG,2023-24,7,ENG-newcastle-united,Newcastle United,38,18,6,14,85,62,23,60,WWDLW
+ENG,2023-24,8,ENG-manchester-united,Manchester United,38,18,6,14,57,58,-1,60,DLLWW
+ENG,2023-24,9,ENG-west-ham-united,West Ham United,38,14,10,14,60,74,-14,52,LDLWL
+ENG,2023-24,10,ENG-crystal-palace,Crystal Palace,38,13,10,15,57,58,-1,49,WDWWW
+ENG,2023-24,11,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,12,12,14,55,62,-7,48,LWDLL
+ENG,2023-24,12,ENG-everton,Everton,38,13,9,16,40,51,-11,48,WWDWL
+ENG,2023-24,13,ENG-bournemouth,Bournemouth,38,13,9,16,54,67,-13,48,WWLLL
+ENG,2023-24,14,ENG-fulham,Fulham,38,13,8,17,55,61,-6,47,LDDLW
+ENG,2023-24,15,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,13,7,18,50,65,-15,46,LWLLL
+ENG,2023-24,16,ENG-brentford,Brentford,38,10,9,19,56,65,-9,39,WLDWL
+ENG,2023-24,17,ENG-nottingham-forest,Nottingham Forest,38,9,9,20,49,67,-18,36,LLWLW
+ENG,2023-24,18,ENG-luton-town,Luton Town,38,6,8,24,52,85,-33,26,LLDLL
+ENG,2023-24,19,ENG-burnley,Burnley,38,5,9,24,41,78,-37,24,WDLLL
+ENG,2023-24,20,ENG-sheffield-united,Sheffield United,38,3,7,28,35,104,-69,16,LLLLL
+ENG,2024-25,1,ENG-liverpool,Liverpool,38,25,9,4,86,41,45,84,WLDLD
+ENG,2024-25,2,ENG-arsenal,Arsenal,38,20,14,4,69,34,35,74,DLDWW
+ENG,2024-25,3,ENG-manchester-city,Manchester City,38,21,8,9,72,44,28,71,WWDWW
+ENG,2024-25,4,ENG-chelsea,Chelsea,38,20,9,9,64,43,21,69,WWLWW
+ENG,2024-25,5,ENG-newcastle-united,Newcastle United,38,20,6,12,68,47,21,66,WDWLL
+ENG,2024-25,6,ENG-aston-villa,Aston Villa,38,19,9,10,58,51,7,66,LWWWL
+ENG,2024-25,7,ENG-nottingham-forest,Nottingham Forest,38,19,8,11,58,46,12,65,LDDWL
+ENG,2024-25,8,ENG-brighton-and-hove-albion,Brighton and Hove Albion,38,16,13,9,66,59,7,61,WDWWW
+ENG,2024-25,9,ENG-bournemouth,Bournemouth,38,15,11,12,58,46,12,56,DWLLW
+ENG,2024-25,10,ENG-brentford,Brentford,38,16,8,14,66,57,9,56,WWWLD
+ENG,2024-25,11,ENG-fulham,Fulham,38,15,9,14,54,54,0,54,WLLWL
+ENG,2024-25,12,ENG-crystal-palace,Crystal Palace,38,13,14,11,51,51,0,53,DDWWD
+ENG,2024-25,13,ENG-everton,Everton,38,11,15,12,42,44,-2,48,LDWWW
+ENG,2024-25,14,ENG-west-ham-united,West Ham United,38,11,10,17,46,62,-16,43,LDWLW
+ENG,2024-25,15,ENG-manchester-united,Manchester United,38,11,9,18,44,54,-10,42,DLLLW
+ENG,2024-25,16,ENG-wolverhampton-wanderers,Wolverhampton Wanderers,38,12,6,20,54,69,-15,42,WLLLD
+ENG,2024-25,17,ENG-tottenham-hotspur,Tottenham Hotspur,38,11,5,22,64,65,-1,38,LDLLL
+ENG,2024-25,18,ENG-leicester-city,Leicester City,38,6,7,25,33,80,-47,25,LWDWL
+ENG,2024-25,19,ENG-ipswich-town,Ipswich Town,38,4,10,24,36,82,-46,22,LDLLL
+ENG,2024-25,20,ENG-southampton,Southampton,38,2,6,30,26,86,-60,12,LLDLL

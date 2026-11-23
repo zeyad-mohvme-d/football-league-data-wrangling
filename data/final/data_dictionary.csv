@@ -1,0 +1,87 @@
+file,column,dtype,non_null,example,description
+matches.csv,match_id,object,4943,EGY-2021-22-RS-R01C02,Unique match key: league-season-position in the raw source (traceable to the raw row/cell)
+matches.csv,league,object,4943,EGY,"ENG = English Premier League (football-data.co.uk), EGY = Egyptian Premier League (Wikipedia)"
+matches.csv,country,object,4943,Egypt,Country of the league
+matches.csv,season,object,4943,2021-22,Season label YYYY-YY
+matches.csv,stage,object,4943,regular_season,regular_season / championship_round / relegation_round (2024-25 Egypt split format)
+matches.csv,match_date,object,3800,2015-08-08,"Match date (UK local calendar date, YYYY-MM-DD); empty for Egyptian grid matches"
+matches.csv,kickoff_utc,object,2280,2019-08-09T19:00:00Z,"Kick-off instant in UTC (ISO 8601, ...Z); only where the source gives a time (2019-20 onward)"
+matches.csv,time_known,bool,4943,False,True when kickoff_utc is available
+matches.csv,date_unknown,bool,4943,True,True when the source gives no date (Egyptian grid)
+matches.csv,home_team_id,object,4943,EGY-al-ahly,Standard team ID (league-slug) of the home side
+matches.csv,home_team_name,object,4943,Al Ahly,Standard name of the home side
+matches.csv,away_team_id,object,4943,EGY-ceramica-cleopatra,Standard team ID of the away side
+matches.csv,away_team_name,object,4943,Ceramica Cleopatra,Standard name of the away side
+matches.csv,home_goals,Int64,4943,4,Full-time goals of the home side (count)
+matches.csv,away_goals,Int64,4943,0,Full-time goals of the away side (count)
+matches.csv,total_goals,Int64,4943,4,home_goals + away_goals (count)
+matches.csv,result,object,4943,H,"H home win, D draw, A away win (computed from goals)"
+matches.csv,result_note,object,3,a,"Footnote letter attached to the score on Wikipedia (e.g. awarded result), else empty"
+matches.csv,ht_home_goals,Int64,3800,0,Half-time goals home (ENG only)
+matches.csv,ht_away_goals,Int64,3800,0,Half-time goals away (ENG only)
+matches.csv,referee,object,3800,M Clattenburg,Referee name (ENG only)
+matches.csv,home_shots,Int64,3800,11,Home side: shots
+matches.csv,away_shots,Int64,3800,7,Away side: shots
+matches.csv,home_shots_on_target,Int64,3800,2,Home side: shots on target
+matches.csv,away_shots_on_target,Int64,3800,3,Away side: shots on target
+matches.csv,home_fouls,Int64,3800,13,Home side: fouls
+matches.csv,away_fouls,Int64,3800,13,Away side: fouls
+matches.csv,home_corners,Int64,3800,6,Home side: corners
+matches.csv,away_corners,Int64,3800,3,Away side: corners
+matches.csv,home_yellow,Int64,3800,3,Home side: yellow
+matches.csv,away_yellow,Int64,3800,4,Away side: yellow
+matches.csv,home_red,Int64,3800,0,Home side: red
+matches.csv,away_red,Int64,3800,0,Away side: red
+matches.csv,home_stadium,object,4770,Cairo International Stadium,Home side: Home stadium (TheSportsDB)
+matches.csv,home_founded_year,Int64,4787,1907,Home side: Founding year (TheSportsDB; 0 treated as missing)
+matches.csv,home_location,object,4787,Cairo,Home side: Club location text (TheSportsDB)
+matches.csv,away_stadium,object,4773,Suez Stadium,Away side: Home stadium (TheSportsDB)
+matches.csv,away_founded_year,Int64,4790,2007,Away side: Founding year (TheSportsDB; 0 treated as missing)
+matches.csv,away_location,object,4790,"Suez, Egypt",Away side: Club location text (TheSportsDB)
+matches.csv,home_team_raw,object,4943,Al Ahly,Home team name exactly as written in the raw source
+matches.csv,away_team_raw,object,4943,Ceramica Cleopatra,Away team name exactly as written in the raw source
+matches.csv,source,object,4943,wikipedia,Raw source of the row
+matches.csv,source_file,object,4943,egyptian_premier_league_202122_2026-11-23.html,Raw snapshot file (see data/raw/MANIFEST.csv)
+matches.csv,source_row,object,4943,grid1_r1_c2,"Line number in the raw CSV, or grid/row/column position in the Wikipedia grid"
+matches.csv,trace_steps,object,4943,grid_to_long;split_score,Pipeline steps that changed or derived this row
+teams.csv,team_id,object,58,EGY-al-ahly,Standard team ID
+teams.csv,team_name,object,58,Al Ahly,Standard team name (TheSportsDB name when matched)
+teams.csv,league,object,58,EGY,"ENG = English Premier League (football-data.co.uk), EGY = Egyptian Premier League (Wikipedia)"
+teams.csv,sportsdb_id,Int64,54,138995,TheSportsDB idTeam
+teams.csv,name_variants,object,58,Al Ahly,All raw spellings mapped to this team
+teams.csv,n_name_variants,int64,58,1,Away side: n name variants
+teams.csv,founded_year,Int64,54,1907,Founding year (TheSportsDB; 0 treated as missing)
+teams.csv,stadium,object,53,Cairo International Stadium,Home stadium (TheSportsDB)
+teams.csv,location,object,54,Cairo,Club location text (TheSportsDB)
+teams.csv,arabic_name,object,20,النادي الاهلي للرياضه البدنيه,Normalised Arabic club name extracted from TheSportsDB alternate names
+teams.csv,alternate_names_en,object,52,Al Ahly Sporting Club; Cairo; Al Ahly SC,Away side: alternate names en
+teams.csv,short_name,object,34,PET,Away side: short name
+teams.csv,website,object,51,alahlyegypt.com,Away side: website
+teams.csv,country,object,58,Egypt,Country of the league
+team_season_table.csv,league,object,272,EGY,"ENG = English Premier League (football-data.co.uk), EGY = Egyptian Premier League (Wikipedia)"
+team_season_table.csv,season,object,272,2021-22,Season label YYYY-YY
+team_season_table.csv,rank,int64,272,1,Final position in the season table
+team_season_table.csv,team_id,object,272,EGY-zamalek,Standard team ID
+team_season_table.csv,team_name,object,272,Zamalek,Standard team name (TheSportsDB name when matched)
+team_season_table.csv,played,int64,272,34,Away side: played
+team_season_table.csv,won,int64,272,24,Away side: won
+team_season_table.csv,drawn,int64,272,5,Away side: drawn
+team_season_table.csv,lost,int64,272,5,Away side: lost
+team_season_table.csv,goals_for,int64,272,62,Away side: goals for
+team_season_table.csv,goals_against,int64,272,29,Away side: goals against
+team_season_table.csv,goal_difference,int64,272,33,Away side: goal difference
+team_season_table.csv,points,int64,272,77,"League points (3 win, 1 draw)"
+team_season_table.csv,recent_form,object,200,DWDWD,"Last 5 results, oldest first (dated leagues only)"
+team_name_mapping.csv,league,object,61,EGY,"ENG = English Premier League (football-data.co.uk), EGY = Egyptian Premier League (Wikipedia)"
+team_name_mapping.csv,raw_name,object,61,Al Ahly,Team name as written in a raw source
+team_name_mapping.csv,first_seen_in,object,61,wikipedia,Away side: first seen in
+team_name_mapping.csv,normalized_name,object,61,ahly,Away side: normalized name
+team_name_mapping.csv,api_query,object,61,Al Ahly,Away side: api query
+team_name_mapping.csv,canonical_override,object,2,Modern Sport,Away side: canonical override
+team_name_mapping.csv,sportsdb_id,float64,57,138995.0,TheSportsDB idTeam
+team_name_mapping.csv,sportsdb_name,object,57,Al Ahly,Away side: sportsdb name
+team_name_mapping.csv,best_candidate,object,61,Al Ahly,Away side: best candidate
+team_name_mapping.csv,match_score,float64,61,1.0,Fuzzy similarity of the chosen match (0-1)
+team_name_mapping.csv,method,object,61,exact,How the raw name was resolved
+team_name_mapping.csv,team_name,object,61,Al Ahly,Standard team name (TheSportsDB name when matched)
+team_name_mapping.csv,team_id,object,61,EGY-al-ahly,Standard team ID

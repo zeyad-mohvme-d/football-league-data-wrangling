@@ -1,0 +1,5 @@
+# Raw snapshots must keep their exact bytes, otherwise the SHA-256 hashes in
+# data/raw/MANIFEST.csv no longer match after a clone (raw is sacred).
+data/raw/** -text
+*.png binary
+*.xlsx binary

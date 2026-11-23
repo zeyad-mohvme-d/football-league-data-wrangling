@@ -1,0 +1,62 @@
+league,raw_name,api_query,canonical_override,manual_match,note
+ENG,Arsenal,Arsenal,,,
+ENG,Aston Villa,Aston Villa,,,
+ENG,Bournemouth,Bournemouth,,,
+ENG,Brentford,Brentford,,,
+ENG,Brighton,Brighton and Hove Albion,,,abbreviated in football-data
+ENG,Burnley,Burnley,,,
+ENG,Cardiff,Cardiff City,,,abbreviated in football-data
+ENG,Chelsea,Chelsea,,,
+ENG,Crystal Palace,Crystal Palace,,,
+ENG,Everton,Everton,,,
+ENG,Fulham,Fulham,,,
+ENG,Huddersfield,Huddersfield Town,,,abbreviated in football-data
+ENG,Hull,Hull City,,,abbreviated in football-data
+ENG,Ipswich,Ipswich Town,,,abbreviated in football-data
+ENG,Leeds,Leeds United,,,abbreviated in football-data
+ENG,Leicester,Leicester City,,,abbreviated in football-data
+ENG,Liverpool,Liverpool,,,
+ENG,Luton,Luton Town,,,abbreviated in football-data
+ENG,Man City,Manchester City,,,'Man' abbreviation; a raw search for 'Man City' is unsafe
+ENG,Man United,Manchester United,,,raw search 'Man United' returns 'Manly United' (Australia) - wrong club
+ENG,Middlesbrough,Middlesbrough,,,
+ENG,Newcastle,Newcastle United,,,abbreviated in football-data
+ENG,Norwich,Norwich City,,,abbreviated in football-data
+ENG,Nott'm Forest,Nottingham Forest,,,apostrophe abbreviation; API search returns only a NETBALL team 'Nottingham Forest' -> no soccer record available
+ENG,Sheffield United,Sheffield United,,,
+ENG,Southampton,Southampton,,,
+ENG,Stoke,Stoke City,,,abbreviated in football-data
+ENG,Sunderland,Sunderland,,,
+ENG,Swansea,Swansea City,,,abbreviated in football-data
+ENG,Tottenham,Tottenham Hotspur,,,abbreviated in football-data
+ENG,Watford,Watford,,,
+ENG,West Brom,West Bromwich Albion,,,abbreviated in football-data
+ENG,West Ham,West Ham United,,,abbreviated in football-data
+ENG,Wolves,Wolverhampton Wanderers,,Wolverhampton Wanderers,"nickname, not similar to the official name; raw search 'Wolves' returns 'Wolves SC' (Bermuda). Reviewed manual match."
+EGY,Al Ahly,Al Ahly,,,
+EGY,Al Ittihad,Al Ittihad Alexandria,,,ambiguous: several 'Al Ittihad' clubs exist in the Arab world
+EGY,Al Masry,Al Masry,,,
+EGY,Al Mokawloon Al Arab,Al Mokawloon Al Arab,,,also known as Arab Contractors
+EGY,Aswan,Aswan,,,
+EGY,Baladiyat El Mahalla,Baladiyat El Mahalla,,,no TheSportsDB record found (tried several spellings); team kept without details
+EGY,Ceramica Cleopatra,Ceramica Cleopatra,,,
+EGY,ENPPI,ENPPI,,,
+EGY,Eastern Company,Eastern Company,,,no TheSportsDB record found (tried several spellings); team kept without details
+EGY,El Dakhleya,El Dakhleya,,,
+EGY,El Gouna,El Gouna,,,
+EGY,Future,Future,Modern Sport,,club renamed: Future FC (2021-22) -> Modern Future (2023-24) -> Modern Sport (2024-25); API search 'Future' returns Modern Sport
+EGY,Ghazl El Mahalla,Ghazl El Mahalla,,,
+EGY,Haras El Hodoud,Haras El Hodoud,,,
+EGY,Ismaily,Ismaily,,,
+EGY,Misr Lel Makkasa,Misr Lel Makkasa,,,
+EGY,Modern Future,Modern Future,Modern Sport,,same club as Future / Modern Sport (renamed)
+EGY,Modern Sport,Modern Sport,,,
+EGY,National Bank,National Bank of Egypt,,,short form used on the 2022-23 page
+EGY,National Bank of Egypt,National Bank of Egypt,,,
+EGY,Petrojet,Petrojet,,,
+EGY,Pharco,Pharco,,,
+EGY,Pyramids,Pyramids,,,
+EGY,Smouha,Smouha,,,
+EGY,Tala'ea El Gaish,Tala'ea El Gaish,,,no TheSportsDB record found (tried several spellings); team kept without details
+EGY,ZED,ZED,,,
+EGY,Zamalek,Zamalek,,,
