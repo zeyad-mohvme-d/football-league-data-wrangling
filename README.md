@@ -87,3 +87,6 @@ Notes with computed findings: [`reports/visualization_notes.md`](reports/visuali
 | Member 6 | Validation & publishing lead | `src/common.py`, `src/stage6_validation.py`, `src/publishing.py`, `src/pipeline.py`, `config.yaml`, `schedule.md`, `README.md`, `data/final/` |
 
 A full academic walkthrough of every stage and file is in [`PROJECT_EXPLANATION.md`](PROJECT_EXPLANATION.md).
+A simpler study version (PDF, with examples, figures, defense answers and a self-test) is [`Study_Guide.pdf`](Study_Guide.pdf).
+To see all the code run stage by stage with its results, open
+[`notebooks/02_full_pipeline_walkthrough.ipynb`](notebooks/02_full_pipeline_walkthrough.ipynb).
