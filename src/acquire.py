@@ -2,7 +2,7 @@
 
 Owners: Files & profiling lead (football-data files, manifest),
         Scraping & text lead (Wikipedia scraper + cache),
-        API & integration lead (TheSportsDB).
+        API & integration lead (TheSportsDB; Anas-Elsaka).
 
 Rules implemented here
   * Raw is sacred: a URL already listed in MANIFEST.csv is never downloaded again;

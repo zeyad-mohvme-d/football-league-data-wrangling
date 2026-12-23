@@ -1,6 +1,6 @@
 """Polite HTTP client: timeouts, retries with increasing waits, robots.txt, rate limiting.
 
-Owner: API & integration lead (retries/timeouts) + Scraping & text lead (robots, delay).
+Owner: Anas-Elsaka — API & integration lead (retries/timeouts) + Scraping & text lead (robots, delay).
 
 Every network call of the project goes through `PoliteClient.get()`:
   * a descriptive User-Agent with a contact e-mail (config.http.user_agent);

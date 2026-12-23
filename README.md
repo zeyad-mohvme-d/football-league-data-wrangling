@@ -80,7 +80,7 @@ Notes with computed findings: [`reports/visualization_notes.md`](reports/visuali
 | Member | Role | Files owned |
 |---|---|---|
 | Member 1 | Files & profiling lead | `src/acquire.py` (football-data part), `src/stage1_ingestion.py` (season files), `src/profiling.py`, `data/raw/MANIFEST.csv`, `reports/source_evaluation.md`, `reports/data_quality_report.md` |
-| Member 2 | API & integration lead | `src/http_client.py`, `src/acquire.py` (TheSportsDB part), `src/stage5_integration.py`, `reports/integration_report.md` |
+| Anas-Elsaka (Member 2) | API & integration lead | `src/http_client.py`, `src/acquire.py` (TheSportsDB part), `src/stage5_integration.py`, `reports/integration_report.md` |
 | Member 3 | Scraping & text lead | `src/acquire.py` (Wikipedia part), `src/stage1_ingestion.py` (grid parser), `src/text_features.py`, `tests/test_text_features.py` |
 | Member 4 | Cleaning lead | `src/stage4_cleaning.py`, `reference/team_aliases.csv`, `reference/fuzzy_review_decisions.csv`, `reports/cleaning_changelog.csv`, `data/rejected/` |
 | Member 5 | Dates & transformation lead | `src/stage2_dates.py`, `src/stage3_transformation.py`, `src/visualization.py`, `reports/visualization_notes.md` |
